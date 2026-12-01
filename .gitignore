@@ -1,0 +1,4 @@
+/target
+*.txt
+day*/day[0-9]*
+!day*/*.rs
