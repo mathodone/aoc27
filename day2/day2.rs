@@ -1,4 +1,4 @@
-// I'm overall please with this solution but the next refactor step would definitely be to
+// I'm overall pleased with this solution but the next refactor step would definitely be to
 // define distances such that they are not manually enumerated.
 //
 // I figured out a possible closed-form solution for Part 2 but did not feel like figuring out
