@@ -1,3 +1,13 @@
+// I'm overall please with this solution but the next refactor step would definitely be to
+// define distances such that they are not manually enumerated.
+//
+// I figured out a possible closed-form solution for Part 2 but did not feel like figuring out
+// how to define the "Transition Function" that would be necessary. Basically the approach is:
+// We start on r and the furthest distance for a given color is that same color, so repeat 'r'
+// until count = 0 and then we have to transition to the next furthest. That transition value
+// is a distance that gets added to the total distance based on what the transition actually is,
+// i.e. we end up with something like, for a given program 'rvrrgbrvygb':
+// count(r)*6 + transition(r,v) + count(v)*6 + transition(v,b) + ... 
 use std::fs;
 use std::collections::HashMap;
 use std::collections::BTreeSet;
